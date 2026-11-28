@@ -1,6 +1,6 @@
 # Successful Production Deploys
 
-*Successful production deploys with duration.*
+*The slowest rollouts speak first.*
 
 [Spark · Easy · on DataDriven](https://datadriven.io/problems/successful_production_deploys)
 
