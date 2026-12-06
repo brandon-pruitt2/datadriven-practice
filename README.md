@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Repeat Purchase Window](./practice/spark/repeat-purchase-window) | Spark | Medium | 2026-10-30 |
 | [Where The Rows Go](./practice/spark/where-the-rows-go) | Spark | Easy | 2026-10-29 |
 | [Highest Cost Per Team](./practice/spark/highest-cost-per-team) | Spark | Easy | 2026-10-29 |
-| [Transaction Source Features](./practice/spark/transaction-source-features) | Spark | Easy | 2026-10-29 |
+| [Transaction Source Features](./practice/spark/transaction-source-features) | Spark | Medium | 2026-10-29 |
 | [Content Type Distribution](./practice/spark/content-type-distribution) | Spark | Easy | 2026-10-29 |
 | [Errors With Service Health](./practice/spark/errors-with-service-health) | Spark | Hard | 2026-10-29 |
 | [Successful Production Deploys](./practice/spark/successful-production-deploys) | Spark | Hard | 2026-10-29 |
