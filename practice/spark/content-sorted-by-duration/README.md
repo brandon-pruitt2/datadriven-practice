@@ -2,7 +2,7 @@
 
 *The catalog, sorted by length.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/content_sorted_by_duration)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/content_sorted_by_duration)
 
 ## How it went
 
