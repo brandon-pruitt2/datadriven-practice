@@ -2,7 +2,7 @@
 
 *A push isn't a win until a thumb taps it.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/did_anyone_actually_read_it)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/did_anyone_actually_read_it)
 
 ## How it went
 
