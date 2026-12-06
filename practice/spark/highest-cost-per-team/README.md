@@ -2,7 +2,7 @@
 
 *Peak cost, team by team.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/highest_cost_per_team)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/highest_cost_per_team)
 
 ## How it went
 
