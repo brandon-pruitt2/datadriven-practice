@@ -2,7 +2,7 @@
 
 *The slowest rollouts speak first.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/successful_production_deploys)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/successful_production_deploys)
 
 ## How it went
 
