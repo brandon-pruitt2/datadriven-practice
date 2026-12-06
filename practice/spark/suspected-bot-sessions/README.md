@@ -2,7 +2,7 @@
 
 *5 seconds or less. Probably a bot.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/suspected_bot_sessions)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/suspected_bot_sessions)
 
 ## How it went
 
