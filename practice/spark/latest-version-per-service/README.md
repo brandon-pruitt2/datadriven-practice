@@ -2,7 +2,7 @@
 
 *The latest version deployed. Each service.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/latest_version_per_service)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/latest_version_per_service)
 
 ## How it went
 
