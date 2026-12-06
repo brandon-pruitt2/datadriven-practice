@@ -2,7 +2,7 @@
 
 *Every run carries the full measure of all who ended the same way.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_weight_of_a_verdict)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_a_verdict)
 
 ## How it went
 
