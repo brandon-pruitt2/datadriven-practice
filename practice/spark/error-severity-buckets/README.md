@@ -2,7 +2,7 @@
 
 *Errors sorted by how much they hurt.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/error_severity_buckets)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/error_severity_buckets)
 
 ## How it went
 

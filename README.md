@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Content Sorted by Duration](./practice/spark/content-sorted-by-duration) | Spark | Easy | 2026-10-29 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Easy | 2026-10-29 |
 | [The Weight of a Verdict](./practice/spark/the-weight-of-a-verdict) | Spark | Easy | 2026-10-29 |
-| [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Easy | 2026-10-29 |
+| [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Hard | 2026-10-29 |
 | [Sirens and Smoke](./practice/spark/sirens-and-smoke) | Spark | Hard | 2026-10-29 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-29 |
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-10-29 |
