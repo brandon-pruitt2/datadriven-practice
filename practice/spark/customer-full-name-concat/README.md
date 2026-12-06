@@ -2,7 +2,7 @@
 
 *First name, last name. Combine them.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/customer_full_name_concat)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/customer_full_name_concat)
 
 ## How it went
 
