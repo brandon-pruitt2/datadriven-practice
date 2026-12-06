@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Easy | 2026-10-29 |
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Easy | 2026-10-29 |
 | [Active Token Owners in 2026](./practice/spark/active-token-owners-in-year) | Spark | Easy | 2026-10-29 |
-| [Present and Accounted For](./practice/spark/present-and-accounted-for) | Spark | Easy | 2026-10-28 |
+| [Present and Accounted For](./practice/spark/present-and-accounted-for) | Spark | Hard | 2026-10-28 |
 | [Between the Spaces](./practice/spark/between-the-spaces) | Spark | Medium | 2026-10-28 |
 | [Latest Version Per Service](./practice/spark/latest-version-per-service) | Spark | Medium | 2026-10-28 |
 | [Thirty Days of Shipping](./practice/spark/thirty-days-of-shipping) | Spark | Medium | 2026-10-28 |

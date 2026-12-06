@@ -2,7 +2,7 @@
 
 *Every product lands on the report, even the ones Electronics never touched.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/present_and_accounted_for)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/present_and_accounted_for)
 
 ## How it went
 
