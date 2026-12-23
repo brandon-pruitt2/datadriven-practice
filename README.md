@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Latest Version Per Service](./practice/spark/latest-version-per-service) | Spark | Medium | 2026-10-28 |
 | [Thirty Days of Shipping](./practice/spark/thirty-days-of-shipping) | Spark | Medium | 2026-10-28 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-28 |
-| [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-10-10 |
+| [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-10-10 |
 | [The Crown Jewels](./practice/spark/the-crown-jewels) | Spark | Easy | 2026-10-10 |
 | [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-10-08 |
 
