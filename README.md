@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Between the Spaces](./practice/spark/between-the-spaces) | Spark | Medium | 2026-10-28 |
 | [Latest Version Per Service](./practice/spark/latest-version-per-service) | Spark | Medium | 2026-10-28 |
 | [Thirty Days of Shipping](./practice/spark/thirty-days-of-shipping) | Spark | Medium | 2026-10-28 |
-| [Active Campaigns](./practice/spark/active-campaigns) | Spark | Hard | 2026-10-28 |
+| [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-10-10 |
 | [The Crown Jewels](./practice/spark/the-crown-jewels) | Spark | Easy | 2026-10-10 |
 | [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-10-08 |
