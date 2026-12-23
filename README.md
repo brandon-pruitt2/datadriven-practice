@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-10-29 |
 | [Present and Accounted For](./practice/spark/present-and-accounted-for) | Spark | Hard | 2026-10-28 |
 | [Between the Spaces](./practice/spark/between-the-spaces) | Spark | Medium | 2026-10-28 |
-| [Latest Version Per Service](./practice/spark/latest-version-per-service) | Spark | Medium | 2026-10-28 |
+| [Where Things Landed](./practice/spark/where-things-landed) | Spark | Medium | 2026-10-28 |
 | [Thirty Days of Shipping](./practice/spark/thirty-days-of-shipping) | Spark | Medium | 2026-10-28 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-28 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-10-10 |
