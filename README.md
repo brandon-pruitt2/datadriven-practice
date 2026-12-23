@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 |---|---|---|---|
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-10-30 |
 | [Battle of the Aisles](./practice/spark/battle-of-the-aisles) | Spark | Medium | 2026-10-30 |
-| [Repeat Purchase Window](./practice/spark/repeat-purchase-window) | Spark | Medium | 2026-10-30 |
+| [When Regulars Go Quiet](./practice/spark/when-regulars-go-quiet) | Spark | Medium | 2026-10-30 |
 | [Where The Rows Go](./practice/spark/where-the-rows-go) | Spark | Hard | 2026-10-29 |
 | [Highest Cost Per Team](./practice/spark/highest-cost-per-team) | Spark | Medium | 2026-10-29 |
 | [The Missing Middle](./practice/spark/the-missing-middle) | Spark | Medium | 2026-10-29 |

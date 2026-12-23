@@ -1,8 +1,8 @@
-# Repeat Purchase Window
+# When Regulars Go Quiet
 
-*The retention squad is looking for repeat purchasers.*
+*Day 65 is when we worry*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/repeat_purchase_window)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/when_regulars_go_quiet)
 
 ## How it went
 
