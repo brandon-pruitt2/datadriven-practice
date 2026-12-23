@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Active Campaigns](./practice/spark/active-campaigns) | Spark | Hard | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-10-10 |
 | [The Crown Jewels](./practice/spark/the-crown-jewels) | Spark | Easy | 2026-10-10 |
-| [Above Average Interactions](./practice/spark/above-average-interactions) | Spark | Medium | 2026-10-08 |
+| [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-10-08 |
 
 <!-- datadriven:index:end -->
 
