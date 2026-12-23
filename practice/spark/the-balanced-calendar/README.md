@@ -1,8 +1,8 @@
-# Content Type Distribution
+# The Balanced Calendar
 
-*How many of each content type?*
+*We may be overdoing one format*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/content_type_distribution)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_balanced_calendar)
 
 ## How it went
 
