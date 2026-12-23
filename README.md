@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civic_ferret_6559), commit
 | [Repeat Purchase Window](./practice/spark/repeat-purchase-window) | Spark | Medium | 2026-10-30 |
 | [Where The Rows Go](./practice/spark/where-the-rows-go) | Spark | Hard | 2026-10-29 |
 | [Highest Cost Per Team](./practice/spark/highest-cost-per-team) | Spark | Medium | 2026-10-29 |
-| [Transaction Source Features](./practice/spark/transaction-source-features) | Spark | Medium | 2026-10-29 |
+| [The Missing Middle](./practice/spark/the-missing-middle) | Spark | Medium | 2026-10-29 |
 | [The Balanced Calendar](./practice/spark/the-balanced-calendar) | Spark | Easy | 2026-10-29 |
 | [In Sickness and in Health](./practice/spark/in-sickness-and-in-health) | Spark | Hard | 2026-10-29 |
 | [The Long Road Live](./practice/spark/the-long-road-live) | Spark | Hard | 2026-10-29 |
